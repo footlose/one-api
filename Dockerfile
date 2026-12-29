@@ -5,6 +5,8 @@ WORKDIR /web
 COPY ./VERSION .
 COPY ./web .
 
+RUN mkdir -p /web/build
+
 RUN npm install --prefix /web/default & \
     npm install --prefix /web/berry & \
     npm install --prefix /web/air & \
