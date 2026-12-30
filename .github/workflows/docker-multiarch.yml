@@ -46,6 +46,8 @@ jobs:
           context: .
           platforms: ${{ matrix.platform }}
           push: true
+          provenance: false
+          sbom: false
           tags: ${{ env.IMAGE }}:${{ steps.version.outputs.value }}-${{ matrix.arch }}
 
   merge:
